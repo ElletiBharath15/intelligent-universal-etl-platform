@@ -174,3 +174,751 @@
 2026-07-05 12:17:08,701 - INFO - Data transformation completed successfully.
 2026-07-05 12:17:08,740 - INFO - Data loaded into SQLite successfully.
 2026-07-05 12:17:08,741 - INFO - Data Validation Report Generated.
+2026-07-07 10:35:39,583 - ERROR - File not found: employees
+2026-07-07 10:36:18,282 - INFO - Processing file : data\raw\employees.csv
+2026-07-07 10:36:18,283 - INFO - ========== EXTRACT PHASE STARTED ==========
+2026-07-07 10:36:18,283 - INFO - Input File : data\raw\employees.csv
+2026-07-07 10:36:18,284 - INFO - Detected File Type : .csv
+2026-07-07 10:36:18,335 - INFO - Dataset loaded successfully.
+2026-07-07 10:36:18,347 - INFO - Rows : 30, Columns : 7
+2026-07-07 10:36:18,347 - INFO - ========== EXTRACT PHASE COMPLETED ==========
+2026-07-07 10:36:18,367 - INFO - Starting data transformation...
+2026-07-07 10:36:18,370 - INFO - 0 duplicate row(s) removed.
+2026-07-07 10:36:18,373 - INFO - ID : 0 missing value(s) handled.
+2026-07-07 10:36:18,390 - INFO - Name : 0 missing value(s) handled.
+2026-07-07 10:36:18,391 - INFO - Age : 2 missing value(s) handled.
+2026-07-07 10:36:18,392 - INFO - Department : 0 missing value(s) handled.
+2026-07-07 10:36:18,392 - INFO - Salary : 2 missing value(s) handled.
+2026-07-07 10:36:18,393 - INFO - City : 0 missing value(s) handled.
+2026-07-07 10:36:18,394 - INFO - Joining_Date : 0 missing value(s) handled.
+2026-07-07 10:36:18,396 - INFO - Datatype optimization completed.
+2026-07-07 10:36:18,396 - INFO - Transformation completed.
+2026-07-07 10:36:18,396 - INFO - ========== ANALYSIS PHASE STARTED ==========
+2026-07-07 10:36:18,407 - INFO - Dataset analysis completed.
+2026-07-07 10:39:29,304 - ERROR - File not found: .venv) PS C:\Users\bhara\PycharmProjects\PythonProject> python main.py
+2026-07-07 10:41:58,197 - INFO - Processing file : data/raw/employees.csv
+2026-07-07 10:41:58,199 - INFO - ========== EXTRACT PHASE STARTED ==========
+2026-07-07 10:41:58,200 - INFO - Input File : data/raw/employees.csv
+2026-07-07 10:41:58,201 - INFO - Detected File Type : .csv
+2026-07-07 10:41:58,269 - INFO - Dataset loaded successfully.
+2026-07-07 10:41:58,284 - INFO - Rows : 30, Columns : 7
+2026-07-07 10:41:58,285 - INFO - ========== EXTRACT PHASE COMPLETED ==========
+2026-07-07 10:41:58,303 - INFO - Starting data transformation...
+2026-07-07 10:41:58,305 - INFO - 0 duplicate row(s) removed.
+2026-07-07 10:41:58,308 - INFO - ID : 0 missing value(s) handled.
+2026-07-07 10:41:58,326 - INFO - Name : 0 missing value(s) handled.
+2026-07-07 10:41:58,327 - INFO - Age : 2 missing value(s) handled.
+2026-07-07 10:41:58,329 - INFO - Department : 0 missing value(s) handled.
+2026-07-07 10:41:58,329 - INFO - Salary : 2 missing value(s) handled.
+2026-07-07 10:41:58,330 - INFO - City : 0 missing value(s) handled.
+2026-07-07 10:41:58,332 - INFO - Joining_Date : 0 missing value(s) handled.
+2026-07-07 10:41:58,333 - INFO - Datatype optimization completed.
+2026-07-07 10:41:58,333 - INFO - Transformation completed.
+2026-07-07 10:41:58,333 - INFO - ========== ANALYSIS PHASE STARTED ==========
+2026-07-07 10:41:58,343 - INFO - Dataset analysis completed.
+2026-07-07 10:43:15,060 - INFO - Processing file : data/raw/employees.csv
+2026-07-07 10:43:15,061 - INFO - ========== EXTRACT PHASE STARTED ==========
+2026-07-07 10:43:15,061 - INFO - Input File : data/raw/employees.csv
+2026-07-07 10:43:15,062 - INFO - Detected File Type : .csv
+2026-07-07 10:43:15,077 - INFO - Dataset loaded successfully.
+2026-07-07 10:43:15,086 - INFO - Rows : 30, Columns : 7
+2026-07-07 10:43:15,086 - INFO - ========== EXTRACT PHASE COMPLETED ==========
+2026-07-07 10:43:15,090 - INFO - Starting data transformation...
+2026-07-07 10:43:15,099 - INFO - 0 duplicate row(s) removed.
+2026-07-07 10:43:15,101 - INFO - ID : 0 missing value(s) handled.
+2026-07-07 10:43:15,108 - INFO - Name : 0 missing value(s) handled.
+2026-07-07 10:43:15,110 - INFO - Age : 2 missing value(s) handled.
+2026-07-07 10:43:15,112 - INFO - Department : 0 missing value(s) handled.
+2026-07-07 10:43:15,114 - INFO - Salary : 2 missing value(s) handled.
+2026-07-07 10:43:15,116 - INFO - City : 0 missing value(s) handled.
+2026-07-07 10:43:15,118 - INFO - Joining_Date : 0 missing value(s) handled.
+2026-07-07 10:43:15,120 - INFO - Datatype optimization completed.
+2026-07-07 10:43:15,120 - INFO - Transformation completed.
+2026-07-07 10:43:15,121 - INFO - ========== ANALYSIS PHASE STARTED ==========
+2026-07-07 10:43:15,127 - INFO - Dataset analysis completed.
+2026-07-07 10:43:15,213 - INFO - Data loaded into SQLite successfully.
+2026-07-07 10:43:15,219 - INFO - Data Validation Report Generated.
+2026-07-07 10:43:15,238 - INFO - Universal ETL completed successfully.
+2026-07-07 10:45:04,972 - INFO - Processing file : data/raw/employees.csv
+2026-07-07 10:45:04,973 - INFO - ========== EXTRACT PHASE STARTED ==========
+2026-07-07 10:45:04,973 - INFO - Input File : data/raw/employees.csv
+2026-07-07 10:45:04,974 - INFO - Detected File Type : .csv
+2026-07-07 10:45:04,988 - INFO - Dataset loaded successfully.
+2026-07-07 10:45:04,993 - INFO - Rows : 30, Columns : 7
+2026-07-07 10:45:04,993 - INFO - ========== EXTRACT PHASE COMPLETED ==========
+2026-07-07 10:45:04,997 - INFO - Starting data transformation...
+2026-07-07 10:45:05,000 - INFO - 0 duplicate row(s) removed.
+2026-07-07 10:45:05,001 - INFO - ID : 0 missing value(s) handled.
+2026-07-07 10:45:05,008 - INFO - Name : 0 missing value(s) handled.
+2026-07-07 10:45:05,009 - INFO - Age : 2 missing value(s) handled.
+2026-07-07 10:45:05,011 - INFO - Department : 0 missing value(s) handled.
+2026-07-07 10:45:05,012 - INFO - Salary : 2 missing value(s) handled.
+2026-07-07 10:45:05,013 - INFO - City : 0 missing value(s) handled.
+2026-07-07 10:45:05,014 - INFO - Joining_Date : 0 missing value(s) handled.
+2026-07-07 10:45:05,015 - INFO - Datatype optimization completed.
+2026-07-07 10:45:05,015 - INFO - Transformation completed.
+2026-07-07 10:45:05,015 - INFO - ========== ANALYSIS PHASE STARTED ==========
+2026-07-07 10:45:05,019 - INFO - Dataset analysis completed.
+2026-07-07 10:45:05,132 - INFO - Data loaded into SQLite successfully.
+2026-07-07 10:45:05,134 - INFO - Data Validation Report Generated.
+2026-07-07 10:45:05,144 - INFO - Universal ETL completed successfully.
+2026-07-07 10:53:43,796 - INFO - Processing file : data/raw/employees.csv
+2026-07-07 10:53:43,797 - INFO - ========== EXTRACT PHASE STARTED ==========
+2026-07-07 10:53:43,798 - INFO - Input File : data/raw/employees.csv
+2026-07-07 10:53:43,798 - INFO - Detected File Type : .csv
+2026-07-07 10:53:43,831 - INFO - Dataset loaded successfully.
+2026-07-07 10:53:43,835 - INFO - Rows : 30, Columns : 7
+2026-07-07 10:53:43,835 - INFO - ========== EXTRACT PHASE COMPLETED ==========
+2026-07-07 10:53:43,848 - INFO - Starting data transformation...
+2026-07-07 10:53:43,851 - INFO - 0 duplicate row(s) removed.
+2026-07-07 10:53:43,853 - INFO - ID : 0 missing value(s) handled.
+2026-07-07 10:53:43,865 - INFO - Name : 0 missing value(s) handled.
+2026-07-07 10:53:43,866 - INFO - Age : 2 missing value(s) handled.
+2026-07-07 10:53:43,867 - INFO - Department : 0 missing value(s) handled.
+2026-07-07 10:53:43,868 - INFO - Salary : 2 missing value(s) handled.
+2026-07-07 10:53:43,869 - INFO - City : 0 missing value(s) handled.
+2026-07-07 10:53:43,869 - INFO - Joining_Date : 0 missing value(s) handled.
+2026-07-07 10:53:43,871 - INFO - Datatype optimization completed.
+2026-07-07 10:53:43,871 - INFO - Transformation completed.
+2026-07-07 10:53:43,871 - INFO - ========== ANALYSIS PHASE STARTED ==========
+2026-07-07 10:53:43,880 - INFO - Dataset analysis completed.
+2026-07-07 10:53:43,881 - INFO - ========== LOAD PHASE STARTED ==========
+2026-07-07 10:53:43,902 - INFO - Data loaded into SQLite successfully.
+2026-07-07 10:53:43,902 - INFO - ========== LOAD PHASE COMPLETED ==========
+2026-07-07 10:53:43,906 - INFO - Dynamic Data Validation Report Generated.
+2026-07-07 10:53:43,916 - INFO - Universal ETL completed successfully.
+2026-07-07 10:55:36,624 - INFO - Processing file : data/raw/students.csv
+2026-07-07 10:55:36,625 - INFO - ========== EXTRACT PHASE STARTED ==========
+2026-07-07 10:55:36,626 - INFO - Input File : data/raw/students.csv
+2026-07-07 10:55:36,627 - INFO - Detected File Type : .csv
+2026-07-07 10:55:36,640 - INFO - Dataset loaded successfully.
+2026-07-07 10:55:36,644 - INFO - Rows : 4, Columns : 4
+2026-07-07 10:55:36,644 - INFO - ========== EXTRACT PHASE COMPLETED ==========
+2026-07-07 10:55:36,648 - INFO - Starting data transformation...
+2026-07-07 10:55:36,652 - INFO - 0 duplicate row(s) removed.
+2026-07-07 10:55:36,654 - INFO - Student_ID : 0 missing value(s) handled.
+2026-07-07 10:55:36,661 - INFO - Name : 0 missing value(s) handled.
+2026-07-07 10:55:36,661 - INFO - Marks : 1 missing value(s) handled.
+2026-07-07 10:55:36,662 - INFO - Branch : 0 missing value(s) handled.
+2026-07-07 10:55:36,663 - INFO - Datatype optimization completed.
+2026-07-07 10:55:36,663 - INFO - Transformation completed.
+2026-07-07 10:55:36,663 - INFO - ========== ANALYSIS PHASE STARTED ==========
+2026-07-07 10:55:36,667 - INFO - Dataset analysis completed.
+2026-07-07 10:55:36,670 - INFO - ========== LOAD PHASE STARTED ==========
+2026-07-07 10:55:36,717 - INFO - Data loaded into SQLite successfully.
+2026-07-07 10:55:36,718 - INFO - ========== LOAD PHASE COMPLETED ==========
+2026-07-07 10:55:36,720 - INFO - Dynamic Data Validation Report Generated.
+2026-07-07 10:55:36,725 - INFO - Universal ETL completed successfully.
+2026-07-07 11:00:27,577 - INFO - Processing file : data/raw/employees.csv
+2026-07-07 11:00:27,579 - INFO - ========== EXTRACT PHASE STARTED ==========
+2026-07-07 11:00:27,580 - INFO - Input File : data/raw/employees.csv
+2026-07-07 11:00:27,580 - INFO - Detected File Type : .csv
+2026-07-07 11:00:27,629 - INFO - Dataset loaded successfully.
+2026-07-07 11:00:27,637 - INFO - Rows : 30, Columns : 7
+2026-07-07 11:00:27,637 - INFO - ========== EXTRACT PHASE COMPLETED ==========
+2026-07-07 11:00:27,651 - INFO - Starting data transformation...
+2026-07-07 11:00:27,654 - INFO - 0 duplicate row(s) removed.
+2026-07-07 11:00:27,656 - INFO - ID : 0 missing value(s) handled.
+2026-07-07 11:00:27,669 - INFO - Name : 0 missing value(s) handled.
+2026-07-07 11:00:27,670 - INFO - Age : 2 missing value(s) handled.
+2026-07-07 11:00:27,672 - INFO - Department : 0 missing value(s) handled.
+2026-07-07 11:00:27,672 - INFO - Salary : 2 missing value(s) handled.
+2026-07-07 11:00:27,673 - INFO - City : 0 missing value(s) handled.
+2026-07-07 11:00:27,674 - INFO - Joining_Date : 0 missing value(s) handled.
+2026-07-07 11:00:27,676 - INFO - Datatype optimization completed.
+2026-07-07 11:00:27,676 - INFO - Transformation completed.
+2026-07-07 11:00:27,676 - INFO - Starting AI Data Validation...
+2026-07-07 11:00:27,687 - INFO - AI Validation Completed Successfully
+2026-07-07 11:00:27,687 - INFO - ========== ANALYSIS PHASE STARTED ==========
+2026-07-07 11:00:27,691 - INFO - Dataset analysis completed.
+2026-07-07 11:00:27,692 - INFO - ========== LOAD PHASE STARTED ==========
+2026-07-07 11:00:27,768 - INFO - Data loaded into SQLite successfully.
+2026-07-07 11:00:27,769 - INFO - ========== LOAD PHASE COMPLETED ==========
+2026-07-07 11:00:27,769 - INFO - ========== ANALYSIS PHASE STARTED ==========
+2026-07-07 11:00:27,776 - INFO - Dataset analysis completed.
+2026-07-07 11:00:27,779 - INFO - ========== LOAD PHASE STARTED ==========
+2026-07-07 11:00:27,820 - INFO - Data loaded into SQLite successfully.
+2026-07-07 11:00:27,821 - INFO - ========== LOAD PHASE COMPLETED ==========
+2026-07-07 11:00:27,828 - INFO - Dynamic Data Validation Report Generated.
+2026-07-07 11:00:27,841 - INFO - Universal ETL completed successfully.
+2026-07-07 11:14:01,254 - INFO - ========== EXTRACT PHASE STARTED ==========
+2026-07-07 11:14:01,254 - INFO - Input File : data/raw/Copy of SaleData(1).xlsx
+2026-07-07 11:14:01,255 - INFO - Detected File Type : .xlsx
+2026-07-07 11:14:01,731 - INFO - Dataset loaded successfully.
+2026-07-07 11:14:01,741 - INFO - Rows : 45, Columns : 13
+2026-07-07 11:14:01,741 - INFO - ========== EXTRACT PHASE COMPLETED ==========
+2026-07-07 11:14:01,766 - INFO - Starting data transformation...
+2026-07-07 11:14:01,821 - INFO - 0 duplicate row(s) removed.
+2026-07-07 11:14:01,837 - INFO - s.no : 2 missing value(s) handled.
+2026-07-07 11:14:02,030 - INFO - OrderDate : 2 missing value(s) handled.
+2026-07-07 11:14:02,073 - INFO - Region : 2 missing value(s) handled.
+2026-07-07 11:14:02,093 - INFO - Manager : 2 missing value(s) handled.
+2026-07-07 11:14:02,099 - INFO - SalesMan : 2 missing value(s) handled.
+2026-07-07 11:14:02,103 - INFO - Item : 2 missing value(s) handled.
+2026-07-07 11:14:02,133 - INFO - Units : 0 missing value(s) handled.
+2026-07-07 11:14:02,170 - INFO - Unit_price : 0 missing value(s) handled.
+2026-07-07 11:14:02,177 - INFO - Sale_amt : 0 missing value(s) handled.
+2026-07-07 11:14:02,180 - INFO - vlookup : 2 missing value(s) handled.
+2026-07-07 11:14:02,186 - INFO - Unnamed: 10 : 45 missing value(s) handled.
+2026-07-07 11:14:02,189 - INFO - Unnamed: 11 : 45 missing value(s) handled.
+2026-07-07 11:14:02,196 - INFO - Unnamed: 12 : 44 missing value(s) handled.
+2026-07-07 11:14:02,235 - INFO - Datatype optimization completed.
+2026-07-07 11:14:02,236 - INFO - Transformation completed.
+2026-07-07 11:14:02,236 - INFO - Starting AI Data Validation...
+2026-07-07 11:14:02,282 - INFO - AI Validation Completed Successfully
+2026-07-07 11:14:02,282 - INFO - ========== ANALYSIS PHASE STARTED ==========
+2026-07-07 11:14:02,300 - INFO - Dataset analysis completed.
+2026-07-07 11:14:02,301 - INFO - ========== LOAD PHASE STARTED ==========
+2026-07-07 11:14:02,355 - INFO - Data loaded into SQLite successfully.
+2026-07-07 11:14:02,356 - INFO - ========== LOAD PHASE COMPLETED ==========
+2026-07-07 11:18:26,518 - INFO - ========== EXTRACT PHASE STARTED ==========
+2026-07-07 11:18:26,520 - INFO - Input File : data/raw/Customer-Purchase-History.xlsx
+2026-07-07 11:18:26,520 - INFO - Detected File Type : .xlsx
+2026-07-07 11:18:29,548 - INFO - Dataset loaded successfully.
+2026-07-07 11:18:29,562 - INFO - Rows : 1800, Columns : 10
+2026-07-07 11:18:29,563 - INFO - ========== EXTRACT PHASE COMPLETED ==========
+2026-07-07 11:18:29,579 - INFO - Starting data transformation...
+2026-07-07 11:18:29,598 - INFO - 0 duplicate row(s) removed.
+2026-07-07 11:18:29,660 - INFO - CustomerID : 0 missing value(s) handled.
+2026-07-07 11:18:29,663 - INFO - Product : 0 missing value(s) handled.
+2026-07-07 11:18:29,667 - INFO - PurchaseDate : 0 missing value(s) handled.
+2026-07-07 11:18:29,670 - INFO - Quantity : 0 missing value(s) handled.
+2026-07-07 11:18:29,673 - INFO - UnitPrice : 0 missing value(s) handled.
+2026-07-07 11:18:29,680 - INFO - CustomerName : 0 missing value(s) handled.
+2026-07-07 11:18:29,684 - INFO - ProductCategory : 0 missing value(s) handled.
+2026-07-07 11:18:29,690 - INFO - PaymentMethod : 0 missing value(s) handled.
+2026-07-07 11:18:29,691 - INFO - ReviewRating : 0 missing value(s) handled.
+2026-07-07 11:18:29,692 - INFO - TotalPrice : 0 missing value(s) handled.
+2026-07-07 11:18:29,694 - INFO - Datatype optimization completed.
+2026-07-07 11:18:29,694 - INFO - Transformation completed.
+2026-07-07 11:18:29,694 - INFO - Starting AI Data Validation...
+2026-07-07 11:18:29,800 - INFO - AI Validation Completed Successfully
+2026-07-07 11:18:29,801 - INFO - ========== ANALYSIS PHASE STARTED ==========
+2026-07-07 11:18:29,880 - INFO - Dataset analysis completed.
+2026-07-07 11:18:29,884 - INFO - ========== LOAD PHASE STARTED ==========
+2026-07-07 11:18:30,004 - INFO - Data loaded into SQLite successfully.
+2026-07-07 11:18:30,006 - INFO - ========== LOAD PHASE COMPLETED ==========
+2026-07-07 11:30:25,051 - INFO - ========== EXTRACT PHASE STARTED ==========
+2026-07-07 11:30:25,053 - INFO - Input File : data/raw/Super Store Sales Data.xlsx
+2026-07-07 11:30:25,054 - INFO - Detected File Type : .xlsx
+2026-07-07 11:30:29,912 - INFO - Dataset loaded successfully.
+2026-07-07 11:30:29,929 - INFO - Rows : 13297, Columns : 21
+2026-07-07 11:30:29,930 - INFO - ========== EXTRACT PHASE COMPLETED ==========
+2026-07-07 11:30:29,958 - INFO - Starting data transformation...
+2026-07-07 11:30:30,161 - INFO - 0 duplicate row(s) removed.
+2026-07-07 11:30:30,225 - INFO - order_id : 0 missing value(s) handled.
+2026-07-07 11:30:30,244 - INFO - order_date : 0 missing value(s) handled.
+2026-07-07 11:30:30,264 - INFO - Ship_Date : 0 missing value(s) handled.
+2026-07-07 11:30:30,267 - INFO - Ship Mode : 0 missing value(s) handled.
+2026-07-07 11:30:30,271 - INFO - Customer Name : 0 missing value(s) handled.
+2026-07-07 11:30:30,276 - INFO - Segment : 0 missing value(s) handled.
+2026-07-07 11:30:30,281 - INFO - State : 0 missing value(s) handled.
+2026-07-07 11:30:30,286 - INFO - Country : 0 missing value(s) handled.
+2026-07-07 11:30:30,292 - INFO - Market : 0 missing value(s) handled.
+2026-07-07 11:30:30,295 - INFO - Region : 0 missing value(s) handled.
+2026-07-07 11:30:30,298 - INFO - product_id : 0 missing value(s) handled.
+2026-07-07 11:30:30,302 - INFO - Category : 0 missing value(s) handled.
+2026-07-07 11:30:30,305 - INFO - Sub_Category : 0 missing value(s) handled.
+2026-07-07 11:30:30,309 - INFO - Product Name : 0 missing value(s) handled.
+2026-07-07 11:30:30,310 - INFO - Sales : 0 missing value(s) handled.
+2026-07-07 11:30:30,311 - INFO - quantity : 0 missing value(s) handled.
+2026-07-07 11:30:30,312 - INFO - discount : 0 missing value(s) handled.
+2026-07-07 11:30:30,313 - INFO - profit : 0 missing value(s) handled.
+2026-07-07 11:30:30,314 - INFO - shipping_cost : 0 missing value(s) handled.
+2026-07-07 11:30:30,318 - INFO - order_priority : 0 missing value(s) handled.
+2026-07-07 11:30:30,319 - INFO - year : 0 missing value(s) handled.
+2026-07-07 11:30:30,326 - INFO - Datatype optimization completed.
+2026-07-07 11:30:30,326 - INFO - Transformation completed.
+2026-07-07 11:30:30,327 - INFO - Starting AI Data Validation...
+2026-07-07 11:30:31,162 - INFO - AI Validation Completed Successfully
+2026-07-07 11:30:33,902 - INFO - ========== ANALYSIS PHASE STARTED ==========
+2026-07-07 11:30:33,992 - INFO - Dataset analysis completed.
+2026-07-07 11:30:33,993 - INFO - ========== LOAD PHASE STARTED ==========
+2026-07-07 11:30:34,406 - INFO - Data loaded into SQLite successfully.
+2026-07-07 11:30:34,407 - INFO - ========== LOAD PHASE COMPLETED ==========
+2026-07-07 11:30:56,901 - INFO - ========== EXTRACT PHASE STARTED ==========
+2026-07-07 11:30:56,925 - INFO - Input File : data/raw/Super Store Sales Data.xlsx
+2026-07-07 11:30:56,928 - INFO - Detected File Type : .xlsx
+2026-07-07 11:31:02,103 - INFO - Dataset loaded successfully.
+2026-07-07 11:31:02,116 - INFO - Rows : 13297, Columns : 21
+2026-07-07 11:31:02,116 - INFO - ========== EXTRACT PHASE COMPLETED ==========
+2026-07-07 11:31:02,153 - INFO - Starting data transformation...
+2026-07-07 11:31:02,253 - INFO - 0 duplicate row(s) removed.
+2026-07-07 11:31:02,266 - INFO - order_id : 0 missing value(s) handled.
+2026-07-07 11:31:02,280 - INFO - order_date : 0 missing value(s) handled.
+2026-07-07 11:31:02,288 - INFO - Ship_Date : 0 missing value(s) handled.
+2026-07-07 11:31:02,289 - INFO - Ship Mode : 0 missing value(s) handled.
+2026-07-07 11:31:02,298 - INFO - Customer Name : 0 missing value(s) handled.
+2026-07-07 11:31:02,303 - INFO - Segment : 0 missing value(s) handled.
+2026-07-07 11:31:02,308 - INFO - State : 0 missing value(s) handled.
+2026-07-07 11:31:02,313 - INFO - Country : 0 missing value(s) handled.
+2026-07-07 11:31:02,318 - INFO - Market : 0 missing value(s) handled.
+2026-07-07 11:31:02,323 - INFO - Region : 0 missing value(s) handled.
+2026-07-07 11:31:02,334 - INFO - product_id : 0 missing value(s) handled.
+2026-07-07 11:31:02,338 - INFO - Category : 0 missing value(s) handled.
+2026-07-07 11:31:02,345 - INFO - Sub_Category : 0 missing value(s) handled.
+2026-07-07 11:31:02,351 - INFO - Product Name : 0 missing value(s) handled.
+2026-07-07 11:31:02,352 - INFO - Sales : 0 missing value(s) handled.
+2026-07-07 11:31:02,353 - INFO - quantity : 0 missing value(s) handled.
+2026-07-07 11:31:02,354 - INFO - discount : 0 missing value(s) handled.
+2026-07-07 11:31:02,355 - INFO - profit : 0 missing value(s) handled.
+2026-07-07 11:31:02,356 - INFO - shipping_cost : 0 missing value(s) handled.
+2026-07-07 11:31:02,364 - INFO - order_priority : 0 missing value(s) handled.
+2026-07-07 11:31:02,365 - INFO - year : 0 missing value(s) handled.
+2026-07-07 11:31:02,373 - INFO - Datatype optimization completed.
+2026-07-07 11:31:02,374 - INFO - Transformation completed.
+2026-07-07 11:31:02,374 - INFO - Starting AI Data Validation...
+2026-07-07 11:31:03,172 - INFO - AI Validation Completed Successfully
+2026-07-07 11:31:03,846 - INFO - ========== ANALYSIS PHASE STARTED ==========
+2026-07-07 11:31:04,010 - INFO - Dataset analysis completed.
+2026-07-07 11:31:04,011 - INFO - ========== LOAD PHASE STARTED ==========
+2026-07-07 11:31:04,328 - INFO - Data loaded into SQLite successfully.
+2026-07-07 11:31:04,329 - INFO - ========== LOAD PHASE COMPLETED ==========
+2026-07-07 11:31:22,845 - INFO - ========== EXTRACT PHASE STARTED ==========
+2026-07-07 11:31:22,845 - INFO - Input File : data/raw/Super Store Sales Data.xlsx
+2026-07-07 11:31:22,846 - INFO - Detected File Type : .xlsx
+2026-07-07 11:31:25,433 - INFO - ========== EXTRACT PHASE STARTED ==========
+2026-07-07 11:31:25,462 - INFO - Input File : data/raw/Super Store Sales Data.xlsx
+2026-07-07 11:31:25,468 - INFO - Detected File Type : .xlsx
+2026-07-07 11:31:32,398 - INFO - Dataset loaded successfully.
+2026-07-07 11:31:32,493 - INFO - Rows : 13297, Columns : 21
+2026-07-07 11:31:32,504 - INFO - ========== EXTRACT PHASE COMPLETED ==========
+2026-07-07 11:31:35,217 - INFO - Dataset loaded successfully.
+2026-07-07 11:31:35,222 - INFO - Rows : 13297, Columns : 21
+2026-07-07 11:31:35,222 - INFO - ========== EXTRACT PHASE COMPLETED ==========
+2026-07-07 11:31:35,231 - INFO - Starting data transformation...
+2026-07-07 11:31:35,282 - INFO - 0 duplicate row(s) removed.
+2026-07-07 11:31:35,287 - INFO - order_id : 0 missing value(s) handled.
+2026-07-07 11:31:35,298 - INFO - order_date : 0 missing value(s) handled.
+2026-07-07 11:31:35,310 - INFO - Ship_Date : 0 missing value(s) handled.
+2026-07-07 11:31:35,314 - INFO - Ship Mode : 0 missing value(s) handled.
+2026-07-07 11:31:35,319 - INFO - Customer Name : 0 missing value(s) handled.
+2026-07-07 11:31:35,322 - INFO - Segment : 0 missing value(s) handled.
+2026-07-07 11:31:35,325 - INFO - State : 0 missing value(s) handled.
+2026-07-07 11:31:35,328 - INFO - Country : 0 missing value(s) handled.
+2026-07-07 11:31:35,332 - INFO - Market : 0 missing value(s) handled.
+2026-07-07 11:31:35,335 - INFO - Region : 0 missing value(s) handled.
+2026-07-07 11:31:35,341 - INFO - product_id : 0 missing value(s) handled.
+2026-07-07 11:31:35,346 - INFO - Category : 0 missing value(s) handled.
+2026-07-07 11:31:35,475 - INFO - Sub_Category : 0 missing value(s) handled.
+2026-07-07 11:31:35,480 - INFO - Product Name : 0 missing value(s) handled.
+2026-07-07 11:31:35,482 - INFO - Sales : 0 missing value(s) handled.
+2026-07-07 11:31:35,483 - INFO - quantity : 0 missing value(s) handled.
+2026-07-07 11:31:35,484 - INFO - discount : 0 missing value(s) handled.
+2026-07-07 11:31:35,486 - INFO - profit : 0 missing value(s) handled.
+2026-07-07 11:31:35,487 - INFO - shipping_cost : 0 missing value(s) handled.
+2026-07-07 11:31:35,490 - INFO - order_priority : 0 missing value(s) handled.
+2026-07-07 11:31:35,492 - INFO - year : 0 missing value(s) handled.
+2026-07-07 11:31:35,499 - INFO - Datatype optimization completed.
+2026-07-07 11:31:35,500 - INFO - Transformation completed.
+2026-07-07 11:31:35,501 - INFO - Starting AI Data Validation...
+2026-07-07 11:31:36,439 - INFO - AI Validation Completed Successfully
+2026-07-07 11:31:37,585 - INFO - ========== ANALYSIS PHASE STARTED ==========
+2026-07-07 11:31:37,662 - INFO - Dataset analysis completed.
+2026-07-07 11:31:37,662 - INFO - ========== LOAD PHASE STARTED ==========
+2026-07-07 11:31:37,865 - INFO - Data loaded into SQLite successfully.
+2026-07-07 11:31:37,866 - INFO - ========== LOAD PHASE COMPLETED ==========
+2026-07-07 11:41:29,391 - INFO - ========== EXTRACT PHASE STARTED ==========
+2026-07-07 11:41:29,395 - INFO - Input File : data/raw/employees.csv
+2026-07-07 11:41:29,396 - INFO - Detected File Type : .csv
+2026-07-07 11:41:29,553 - INFO - Dataset loaded successfully.
+2026-07-07 11:41:29,572 - INFO - Rows : 30, Columns : 7
+2026-07-07 11:41:29,573 - INFO - ========== EXTRACT PHASE COMPLETED ==========
+2026-07-07 11:41:29,759 - INFO - Starting data transformation...
+2026-07-07 11:41:30,069 - INFO - 0 duplicate row(s) removed.
+2026-07-07 11:41:30,077 - INFO - ID : 0 missing value(s) handled.
+2026-07-07 11:41:30,225 - INFO - Name : 0 missing value(s) handled.
+2026-07-07 11:41:30,236 - INFO - Age : 2 missing value(s) handled.
+2026-07-07 11:41:30,242 - INFO - Department : 0 missing value(s) handled.
+2026-07-07 11:41:30,248 - INFO - Salary : 2 missing value(s) handled.
+2026-07-07 11:41:30,254 - INFO - City : 0 missing value(s) handled.
+2026-07-07 11:41:30,274 - INFO - Joining_Date : 0 missing value(s) handled.
+2026-07-07 11:41:30,314 - INFO - Datatype optimization completed.
+2026-07-07 11:41:30,321 - INFO - Transformation completed.
+2026-07-07 11:41:30,335 - INFO - Starting AI Data Validation...
+2026-07-07 11:41:30,484 - INFO - AI Validation Completed Successfully
+2026-07-07 11:41:33,619 - INFO - ========== ANALYSIS PHASE STARTED ==========
+2026-07-07 11:41:33,702 - INFO - Dataset analysis completed.
+2026-07-07 11:41:33,703 - INFO - ========== LOAD PHASE STARTED ==========
+2026-07-07 11:41:34,488 - INFO - Data loaded into SQLite successfully.
+2026-07-07 11:41:34,516 - INFO - ========== LOAD PHASE COMPLETED ==========
+2026-07-07 11:41:41,717 - INFO - ========== EXTRACT PHASE STARTED ==========
+2026-07-07 11:41:41,866 - INFO - Input File : data/raw/employees.csv
+2026-07-07 11:41:41,870 - INFO - Detected File Type : .csv
+2026-07-07 11:41:41,879 - INFO - Dataset loaded successfully.
+2026-07-07 11:41:41,999 - INFO - Rows : 30, Columns : 7
+2026-07-07 11:41:42,000 - INFO - ========== EXTRACT PHASE COMPLETED ==========
+2026-07-07 11:41:42,363 - INFO - Starting data transformation...
+2026-07-07 11:41:42,873 - INFO - 0 duplicate row(s) removed.
+2026-07-07 11:41:43,007 - INFO - ID : 0 missing value(s) handled.
+2026-07-07 11:41:43,025 - INFO - Name : 0 missing value(s) handled.
+2026-07-07 11:41:43,033 - INFO - Age : 2 missing value(s) handled.
+2026-07-07 11:41:43,045 - INFO - Department : 0 missing value(s) handled.
+2026-07-07 11:41:43,049 - INFO - Salary : 2 missing value(s) handled.
+2026-07-07 11:41:43,208 - INFO - City : 0 missing value(s) handled.
+2026-07-07 11:41:43,332 - INFO - Joining_Date : 0 missing value(s) handled.
+2026-07-07 11:41:43,337 - INFO - Datatype optimization completed.
+2026-07-07 11:41:43,346 - INFO - Transformation completed.
+2026-07-07 11:41:43,346 - INFO - Starting AI Data Validation...
+2026-07-07 11:41:43,601 - INFO - AI Validation Completed Successfully
+2026-07-07 11:41:44,781 - INFO - ========== ANALYSIS PHASE STARTED ==========
+2026-07-07 11:41:44,839 - INFO - Dataset analysis completed.
+2026-07-07 11:41:44,839 - INFO - ========== LOAD PHASE STARTED ==========
+2026-07-07 11:41:44,951 - INFO - Data loaded into SQLite successfully.
+2026-07-07 11:41:44,955 - INFO - ========== LOAD PHASE COMPLETED ==========
+2026-07-07 11:41:52,577 - INFO - ========== EXTRACT PHASE STARTED ==========
+2026-07-07 11:41:52,578 - INFO - Input File : data/raw/employees.csv
+2026-07-07 11:41:52,579 - INFO - Detected File Type : .csv
+2026-07-07 11:41:52,652 - INFO - Dataset loaded successfully.
+2026-07-07 11:41:52,671 - INFO - Rows : 30, Columns : 7
+2026-07-07 11:41:52,672 - INFO - ========== EXTRACT PHASE COMPLETED ==========
+2026-07-07 11:41:52,832 - INFO - Starting data transformation...
+2026-07-07 11:41:52,846 - INFO - 0 duplicate row(s) removed.
+2026-07-07 11:41:52,849 - INFO - ID : 0 missing value(s) handled.
+2026-07-07 11:41:52,880 - INFO - Name : 0 missing value(s) handled.
+2026-07-07 11:41:52,900 - INFO - Age : 2 missing value(s) handled.
+2026-07-07 11:41:52,997 - INFO - Department : 0 missing value(s) handled.
+2026-07-07 11:41:52,999 - INFO - Salary : 2 missing value(s) handled.
+2026-07-07 11:41:53,003 - INFO - City : 0 missing value(s) handled.
+2026-07-07 11:41:53,006 - INFO - Joining_Date : 0 missing value(s) handled.
+2026-07-07 11:41:53,010 - INFO - Datatype optimization completed.
+2026-07-07 11:41:53,012 - INFO - Transformation completed.
+2026-07-07 11:41:53,012 - INFO - Starting AI Data Validation...
+2026-07-07 11:41:53,052 - INFO - AI Validation Completed Successfully
+2026-07-07 11:41:54,173 - INFO - ========== ANALYSIS PHASE STARTED ==========
+2026-07-07 11:41:54,362 - INFO - Dataset analysis completed.
+2026-07-07 11:41:54,365 - INFO - ========== LOAD PHASE STARTED ==========
+2026-07-07 11:41:54,638 - INFO - Data loaded into SQLite successfully.
+2026-07-07 11:41:54,642 - INFO - ========== LOAD PHASE COMPLETED ==========
+2026-07-07 11:42:06,645 - INFO - ========== EXTRACT PHASE STARTED ==========
+2026-07-07 11:42:06,647 - INFO - Input File : data/raw/employees.csv
+2026-07-07 11:42:06,651 - INFO - Detected File Type : .csv
+2026-07-07 11:42:06,790 - INFO - Dataset loaded successfully.
+2026-07-07 11:42:07,044 - INFO - Rows : 30, Columns : 7
+2026-07-07 11:42:07,045 - INFO - ========== EXTRACT PHASE COMPLETED ==========
+2026-07-07 11:42:07,144 - INFO - Starting data transformation...
+2026-07-07 11:42:07,176 - INFO - 0 duplicate row(s) removed.
+2026-07-07 11:42:07,177 - INFO - ID : 0 missing value(s) handled.
+2026-07-07 11:42:07,191 - INFO - Name : 0 missing value(s) handled.
+2026-07-07 11:42:07,199 - INFO - Age : 2 missing value(s) handled.
+2026-07-07 11:42:07,205 - INFO - Department : 0 missing value(s) handled.
+2026-07-07 11:42:07,214 - INFO - Salary : 2 missing value(s) handled.
+2026-07-07 11:42:07,222 - INFO - City : 0 missing value(s) handled.
+2026-07-07 11:42:07,257 - INFO - Joining_Date : 0 missing value(s) handled.
+2026-07-07 11:42:07,263 - INFO - Datatype optimization completed.
+2026-07-07 11:42:07,266 - INFO - Transformation completed.
+2026-07-07 11:42:07,267 - INFO - Starting AI Data Validation...
+2026-07-07 11:42:07,373 - INFO - AI Validation Completed Successfully
+2026-07-07 11:42:08,738 - INFO - ========== ANALYSIS PHASE STARTED ==========
+2026-07-07 11:42:08,795 - INFO - Dataset analysis completed.
+2026-07-07 11:42:08,799 - INFO - ========== LOAD PHASE STARTED ==========
+2026-07-07 11:42:08,952 - INFO - Data loaded into SQLite successfully.
+2026-07-07 11:42:08,955 - INFO - ========== LOAD PHASE COMPLETED ==========
+2026-07-07 11:42:17,012 - INFO - ========== EXTRACT PHASE STARTED ==========
+2026-07-07 11:42:17,022 - INFO - Input File : data/raw/employees.csv
+2026-07-07 11:42:17,027 - INFO - Detected File Type : .csv
+2026-07-07 11:42:17,039 - INFO - Dataset loaded successfully.
+2026-07-07 11:42:17,146 - INFO - Rows : 30, Columns : 7
+2026-07-07 11:42:17,146 - INFO - ========== EXTRACT PHASE COMPLETED ==========
+2026-07-07 11:42:17,167 - INFO - Starting data transformation...
+2026-07-07 11:42:17,332 - INFO - 0 duplicate row(s) removed.
+2026-07-07 11:42:17,343 - INFO - ID : 0 missing value(s) handled.
+2026-07-07 11:42:17,347 - INFO - Name : 0 missing value(s) handled.
+2026-07-07 11:42:17,453 - INFO - Age : 2 missing value(s) handled.
+2026-07-07 11:42:17,460 - INFO - Department : 0 missing value(s) handled.
+2026-07-07 11:42:17,465 - INFO - Salary : 2 missing value(s) handled.
+2026-07-07 11:42:17,469 - INFO - City : 0 missing value(s) handled.
+2026-07-07 11:42:17,742 - INFO - Joining_Date : 0 missing value(s) handled.
+2026-07-07 11:42:17,749 - INFO - Datatype optimization completed.
+2026-07-07 11:42:17,751 - INFO - Transformation completed.
+2026-07-07 11:42:17,751 - INFO - Starting AI Data Validation...
+2026-07-07 11:42:17,796 - INFO - AI Validation Completed Successfully
+2026-07-07 11:42:19,518 - INFO - ========== ANALYSIS PHASE STARTED ==========
+2026-07-07 11:42:19,576 - INFO - Dataset analysis completed.
+2026-07-07 11:42:19,577 - INFO - ========== LOAD PHASE STARTED ==========
+2026-07-07 11:42:19,700 - INFO - Data loaded into SQLite successfully.
+2026-07-07 11:42:19,701 - INFO - ========== LOAD PHASE COMPLETED ==========
+2026-07-07 11:50:20,821 - INFO - ========== EXTRACT PHASE STARTED ==========
+2026-07-07 11:50:20,823 - INFO - Input File : data/raw/employees.csv
+2026-07-07 11:50:20,828 - INFO - Detected File Type : .csv
+2026-07-07 11:50:21,015 - INFO - Dataset loaded successfully.
+2026-07-07 11:50:21,027 - INFO - Rows : 30, Columns : 7
+2026-07-07 11:50:21,027 - INFO - ========== EXTRACT PHASE COMPLETED ==========
+2026-07-07 11:51:10,235 - INFO - ========== EXTRACT PHASE STARTED ==========
+2026-07-07 11:51:10,247 - INFO - Input File : data/raw/employees.csv
+2026-07-07 11:51:10,247 - INFO - Detected File Type : .csv
+2026-07-07 11:51:11,064 - INFO - Dataset loaded successfully.
+2026-07-07 11:51:11,096 - INFO - Rows : 30, Columns : 7
+2026-07-07 11:51:11,097 - INFO - ========== EXTRACT PHASE COMPLETED ==========
+2026-07-07 11:56:07,979 - INFO - ========== EXTRACT PHASE STARTED ==========
+2026-07-07 11:56:07,981 - INFO - Input File : data/raw/employees.csv
+2026-07-07 11:56:07,982 - INFO - Detected File Type : .csv
+2026-07-07 11:56:08,284 - INFO - Dataset loaded successfully.
+2026-07-07 11:56:08,940 - INFO - Rows : 30, Columns : 7
+2026-07-07 11:56:08,941 - INFO - ========== EXTRACT PHASE COMPLETED ==========
+2026-07-07 11:56:08,941 - INFO - Starting data transformation...
+2026-07-07 11:56:09,154 - INFO - 0 duplicate row(s) removed.
+2026-07-07 11:56:09,285 - INFO - ID : 0 missing value(s) handled.
+2026-07-07 11:56:09,674 - INFO - Name : 0 missing value(s) handled.
+2026-07-07 11:56:09,800 - INFO - Age : 2 missing value(s) handled.
+2026-07-07 11:56:09,894 - INFO - Department : 0 missing value(s) handled.
+2026-07-07 11:56:09,985 - INFO - Salary : 2 missing value(s) handled.
+2026-07-07 11:56:10,156 - INFO - City : 0 missing value(s) handled.
+2026-07-07 11:56:10,166 - INFO - Joining_Date : 0 missing value(s) handled.
+2026-07-07 11:56:10,173 - INFO - Datatype optimization completed.
+2026-07-07 11:56:10,175 - INFO - Transformation completed.
+2026-07-07 11:56:10,464 - INFO - Starting AI Data Validation...
+2026-07-07 11:56:10,780 - INFO - AI Validation Completed Successfully
+2026-07-07 11:56:10,781 - INFO - ========== ANALYSIS PHASE STARTED ==========
+2026-07-07 11:56:10,845 - INFO - Dataset analysis completed.
+2026-07-07 11:56:10,846 - INFO - ========== LOAD PHASE STARTED ==========
+2026-07-07 11:56:11,022 - INFO - Data loaded into SQLite successfully.
+2026-07-07 11:56:11,028 - INFO - ========== LOAD PHASE COMPLETED ==========
+2026-07-07 12:00:31,561 - INFO - ========== EXTRACT PHASE STARTED ==========
+2026-07-07 12:00:31,563 - INFO - Input File : data/raw/employees.csv
+2026-07-07 12:00:31,563 - INFO - Detected File Type : .csv
+2026-07-07 12:00:31,685 - INFO - Dataset loaded successfully.
+2026-07-07 12:00:31,786 - INFO - Rows : 30, Columns : 7
+2026-07-07 12:00:31,786 - INFO - ========== EXTRACT PHASE COMPLETED ==========
+2026-07-07 12:00:31,787 - INFO - Starting data transformation...
+2026-07-07 12:00:31,801 - INFO - 0 duplicate row(s) removed.
+2026-07-07 12:00:31,806 - INFO - ID : 0 missing value(s) handled.
+2026-07-07 12:00:31,822 - INFO - Name : 0 missing value(s) handled.
+2026-07-07 12:00:31,826 - INFO - Age : 2 missing value(s) handled.
+2026-07-07 12:00:31,833 - INFO - Department : 0 missing value(s) handled.
+2026-07-07 12:00:31,837 - INFO - Salary : 2 missing value(s) handled.
+2026-07-07 12:00:31,842 - INFO - City : 0 missing value(s) handled.
+2026-07-07 12:00:31,848 - INFO - Joining_Date : 0 missing value(s) handled.
+2026-07-07 12:00:31,853 - INFO - Datatype optimization completed.
+2026-07-07 12:00:31,856 - INFO - Transformation completed.
+2026-07-07 12:00:31,856 - INFO - Starting AI Data Validation...
+2026-07-07 12:00:31,923 - INFO - AI Validation Completed Successfully
+2026-07-07 12:00:31,924 - INFO - ========== ANALYSIS PHASE STARTED ==========
+2026-07-07 12:00:31,946 - INFO - Dataset analysis completed.
+2026-07-07 12:00:31,947 - INFO - ========== LOAD PHASE STARTED ==========
+2026-07-07 12:00:32,065 - INFO - Data loaded into SQLite successfully.
+2026-07-07 12:00:32,066 - INFO - ========== LOAD PHASE COMPLETED ==========
+2026-07-07 12:00:43,568 - INFO - ========== EXTRACT PHASE STARTED ==========
+2026-07-07 12:00:43,569 - INFO - Input File : data/raw/employees.csv
+2026-07-07 12:00:43,572 - INFO - Detected File Type : .csv
+2026-07-07 12:00:43,592 - INFO - Dataset loaded successfully.
+2026-07-07 12:00:43,607 - INFO - Rows : 30, Columns : 7
+2026-07-07 12:00:43,614 - INFO - ========== EXTRACT PHASE COMPLETED ==========
+2026-07-07 12:00:43,749 - INFO - Starting data transformation...
+2026-07-07 12:00:43,763 - INFO - 0 duplicate row(s) removed.
+2026-07-07 12:00:43,764 - INFO - ID : 0 missing value(s) handled.
+2026-07-07 12:00:43,767 - INFO - Name : 0 missing value(s) handled.
+2026-07-07 12:00:43,769 - INFO - Age : 2 missing value(s) handled.
+2026-07-07 12:00:43,963 - INFO - Department : 0 missing value(s) handled.
+2026-07-07 12:00:43,983 - INFO - Salary : 2 missing value(s) handled.
+2026-07-07 12:00:44,149 - INFO - City : 0 missing value(s) handled.
+2026-07-07 12:00:44,181 - INFO - Joining_Date : 0 missing value(s) handled.
+2026-07-07 12:00:44,184 - INFO - Datatype optimization completed.
+2026-07-07 12:00:44,185 - INFO - Transformation completed.
+2026-07-07 12:00:44,186 - INFO - Starting AI Data Validation...
+2026-07-07 12:00:44,222 - INFO - AI Validation Completed Successfully
+2026-07-07 12:00:44,222 - INFO - ========== ANALYSIS PHASE STARTED ==========
+2026-07-07 12:00:44,245 - INFO - Dataset analysis completed.
+2026-07-07 12:00:44,246 - INFO - ========== LOAD PHASE STARTED ==========
+2026-07-07 12:00:44,312 - INFO - Data loaded into SQLite successfully.
+2026-07-07 12:00:44,312 - INFO - ========== LOAD PHASE COMPLETED ==========
+2026-07-07 12:00:52,147 - INFO - ========== EXTRACT PHASE STARTED ==========
+2026-07-07 12:00:52,149 - INFO - Input File : data/raw/employees.csv
+2026-07-07 12:00:52,150 - INFO - Detected File Type : .csv
+2026-07-07 12:00:52,200 - INFO - Dataset loaded successfully.
+2026-07-07 12:00:52,218 - INFO - Rows : 30, Columns : 7
+2026-07-07 12:00:52,218 - INFO - ========== EXTRACT PHASE COMPLETED ==========
+2026-07-07 12:00:52,220 - INFO - Starting data transformation...
+2026-07-07 12:00:52,233 - INFO - 0 duplicate row(s) removed.
+2026-07-07 12:00:52,235 - INFO - ID : 0 missing value(s) handled.
+2026-07-07 12:00:52,241 - INFO - Name : 0 missing value(s) handled.
+2026-07-07 12:00:52,244 - INFO - Age : 2 missing value(s) handled.
+2026-07-07 12:00:52,256 - INFO - Department : 0 missing value(s) handled.
+2026-07-07 12:00:52,259 - INFO - Salary : 2 missing value(s) handled.
+2026-07-07 12:00:52,269 - INFO - City : 0 missing value(s) handled.
+2026-07-07 12:00:52,274 - INFO - Joining_Date : 0 missing value(s) handled.
+2026-07-07 12:00:52,283 - INFO - Datatype optimization completed.
+2026-07-07 12:00:52,285 - INFO - Transformation completed.
+2026-07-07 12:00:52,286 - INFO - Starting AI Data Validation...
+2026-07-07 12:00:52,371 - INFO - AI Validation Completed Successfully
+2026-07-07 12:00:52,378 - INFO - ========== ANALYSIS PHASE STARTED ==========
+2026-07-07 12:00:52,400 - INFO - Dataset analysis completed.
+2026-07-07 12:00:52,401 - INFO - ========== LOAD PHASE STARTED ==========
+2026-07-07 12:00:52,583 - INFO - Data loaded into SQLite successfully.
+2026-07-07 12:00:52,586 - INFO - ========== LOAD PHASE COMPLETED ==========
+2026-07-07 12:01:00,763 - INFO - ========== EXTRACT PHASE STARTED ==========
+2026-07-07 12:01:00,776 - INFO - Input File : data/raw/employees.csv
+2026-07-07 12:01:00,834 - INFO - Detected File Type : .csv
+2026-07-07 12:01:00,954 - INFO - Dataset loaded successfully.
+2026-07-07 12:01:01,050 - INFO - Rows : 30, Columns : 7
+2026-07-07 12:01:01,051 - INFO - ========== EXTRACT PHASE COMPLETED ==========
+2026-07-07 12:01:01,051 - INFO - Starting data transformation...
+2026-07-07 12:01:01,058 - INFO - 0 duplicate row(s) removed.
+2026-07-07 12:01:01,059 - INFO - ID : 0 missing value(s) handled.
+2026-07-07 12:01:01,064 - INFO - Name : 0 missing value(s) handled.
+2026-07-07 12:01:01,066 - INFO - Age : 2 missing value(s) handled.
+2026-07-07 12:01:01,069 - INFO - Department : 0 missing value(s) handled.
+2026-07-07 12:01:01,073 - INFO - Salary : 2 missing value(s) handled.
+2026-07-07 12:01:01,076 - INFO - City : 0 missing value(s) handled.
+2026-07-07 12:01:01,081 - INFO - Joining_Date : 0 missing value(s) handled.
+2026-07-07 12:01:01,083 - INFO - Datatype optimization completed.
+2026-07-07 12:01:01,084 - INFO - Transformation completed.
+2026-07-07 12:01:01,084 - INFO - Starting AI Data Validation...
+2026-07-07 12:01:01,113 - INFO - AI Validation Completed Successfully
+2026-07-07 12:01:01,114 - INFO - ========== ANALYSIS PHASE STARTED ==========
+2026-07-07 12:01:01,124 - INFO - Dataset analysis completed.
+2026-07-07 12:01:01,127 - INFO - ========== LOAD PHASE STARTED ==========
+2026-07-07 12:01:01,193 - INFO - Data loaded into SQLite successfully.
+2026-07-07 12:01:01,194 - INFO - ========== LOAD PHASE COMPLETED ==========
+2026-07-07 12:02:29,429 - INFO - ========== EXTRACT PHASE STARTED ==========
+2026-07-07 12:02:29,456 - INFO - Input File : data/raw/Customer-Purchase-History.xlsx
+2026-07-07 12:02:29,472 - INFO - Detected File Type : .xlsx
+2026-07-07 12:02:30,456 - INFO - Dataset loaded successfully.
+2026-07-07 12:02:30,477 - INFO - Rows : 1800, Columns : 10
+2026-07-07 12:02:30,478 - INFO - ========== EXTRACT PHASE COMPLETED ==========
+2026-07-07 12:02:30,479 - INFO - Starting data transformation...
+2026-07-07 12:02:30,569 - INFO - 0 duplicate row(s) removed.
+2026-07-07 12:02:30,621 - INFO - CustomerID : 0 missing value(s) handled.
+2026-07-07 12:02:30,628 - INFO - Product : 0 missing value(s) handled.
+2026-07-07 12:02:30,637 - INFO - PurchaseDate : 0 missing value(s) handled.
+2026-07-07 12:02:30,638 - INFO - Quantity : 0 missing value(s) handled.
+2026-07-07 12:02:30,640 - INFO - UnitPrice : 0 missing value(s) handled.
+2026-07-07 12:02:30,666 - INFO - CustomerName : 0 missing value(s) handled.
+2026-07-07 12:02:30,761 - INFO - ProductCategory : 0 missing value(s) handled.
+2026-07-07 12:02:30,768 - INFO - PaymentMethod : 0 missing value(s) handled.
+2026-07-07 12:02:30,771 - INFO - ReviewRating : 0 missing value(s) handled.
+2026-07-07 12:02:30,774 - INFO - TotalPrice : 0 missing value(s) handled.
+2026-07-07 12:02:30,810 - INFO - Datatype optimization completed.
+2026-07-07 12:02:30,822 - INFO - Transformation completed.
+2026-07-07 12:02:30,822 - INFO - Starting AI Data Validation...
+2026-07-07 12:02:30,926 - INFO - AI Validation Completed Successfully
+2026-07-07 12:02:30,926 - INFO - ========== ANALYSIS PHASE STARTED ==========
+2026-07-07 12:02:30,974 - INFO - Dataset analysis completed.
+2026-07-07 12:02:31,029 - INFO - ========== LOAD PHASE STARTED ==========
+2026-07-07 12:02:31,185 - INFO - Data loaded into SQLite successfully.
+2026-07-07 12:02:31,190 - INFO - ========== LOAD PHASE COMPLETED ==========
+2026-07-07 12:27:32,440 - INFO - ========== EXTRACT PHASE STARTED ==========
+2026-07-07 12:27:32,441 - INFO - Input File : data/raw/students.csv
+2026-07-07 12:27:32,441 - INFO - Detected File Type : .csv
+2026-07-07 12:27:32,490 - INFO - Dataset loaded successfully.
+2026-07-07 12:27:32,506 - INFO - Rows : 50, Columns : 8
+2026-07-07 12:27:32,506 - INFO - ========== EXTRACT PHASE COMPLETED ==========
+2026-07-07 12:27:32,506 - INFO - Starting data transformation...
+2026-07-07 12:27:32,533 - INFO - 5 duplicate row(s) removed.
+2026-07-07 12:27:32,551 - INFO - Student_ID : 0 missing value(s) handled.
+2026-07-07 12:27:32,554 - INFO - Name : 0 missing value(s) handled.
+2026-07-07 12:27:32,556 - INFO - Age : 0 missing value(s) handled.
+2026-07-07 12:27:32,557 - INFO - Gender : 0 missing value(s) handled.
+2026-07-07 12:27:32,559 - INFO - Department : 0 missing value(s) handled.
+2026-07-07 12:27:32,559 - INFO - Year : 0 missing value(s) handled.
+2026-07-07 12:27:32,561 - INFO - City : 0 missing value(s) handled.
+2026-07-07 12:27:32,561 - INFO - Marks : 0 missing value(s) handled.
+2026-07-07 12:27:32,562 - INFO - Datatype optimization completed.
+2026-07-07 12:27:32,563 - INFO - Transformation completed.
+2026-07-07 12:27:32,563 - INFO - Starting AI Data Validation...
+2026-07-07 12:27:32,586 - INFO - AI Validation Completed Successfully
+2026-07-07 12:27:32,587 - INFO - ========== ANALYSIS PHASE STARTED ==========
+2026-07-07 12:27:32,597 - INFO - Dataset analysis completed.
+2026-07-07 12:27:32,598 - INFO - ========== LOAD PHASE STARTED ==========
+2026-07-07 12:27:32,685 - INFO - Data loaded into SQLite successfully.
+2026-07-07 12:27:32,685 - INFO - ========== LOAD PHASE COMPLETED ==========
+2026-07-07 12:32:00,977 - INFO - ========== EXTRACT PHASE STARTED ==========
+2026-07-07 12:32:00,979 - INFO - Input File : data/raw/students.csv
+2026-07-07 12:32:00,980 - INFO - Detected File Type : .csv
+2026-07-07 12:32:01,058 - INFO - Dataset loaded successfully.
+2026-07-07 12:32:01,073 - INFO - Rows : 50, Columns : 8
+2026-07-07 12:32:01,074 - INFO - ========== EXTRACT PHASE COMPLETED ==========
+2026-07-07 12:32:01,106 - INFO - Starting data transformation...
+2026-07-07 12:32:01,135 - INFO - 5 duplicate row(s) removed.
+2026-07-07 12:32:01,179 - INFO - Student_ID : 0 missing value(s) handled.
+2026-07-07 12:32:01,183 - INFO - Name : 0 missing value(s) handled.
+2026-07-07 12:32:01,184 - INFO - Age : 0 missing value(s) handled.
+2026-07-07 12:32:01,189 - INFO - Gender : 0 missing value(s) handled.
+2026-07-07 12:32:01,193 - INFO - Department : 0 missing value(s) handled.
+2026-07-07 12:32:01,194 - INFO - Year : 0 missing value(s) handled.
+2026-07-07 12:32:01,198 - INFO - City : 0 missing value(s) handled.
+2026-07-07 12:32:01,199 - INFO - Marks : 0 missing value(s) handled.
+2026-07-07 12:32:01,201 - INFO - Datatype optimization completed.
+2026-07-07 12:32:01,202 - INFO - Transformation completed.
+2026-07-07 12:32:01,211 - INFO - Starting AI Data Validation...
+2026-07-07 12:32:01,271 - INFO - AI Validation Completed Successfully
+2026-07-07 12:32:01,272 - INFO - ========== ANALYSIS PHASE STARTED ==========
+2026-07-07 12:32:01,295 - INFO - Dataset analysis completed.
+2026-07-07 12:32:01,296 - INFO - ========== LOAD PHASE STARTED ==========
+2026-07-07 12:32:01,372 - INFO - Data loaded into SQLite successfully.
+2026-07-07 12:32:01,372 - INFO - ========== LOAD PHASE COMPLETED ==========
+2026-07-07 12:34:30,082 - INFO - ========== EXTRACT PHASE STARTED ==========
+2026-07-07 12:34:30,082 - INFO - Input File : data/raw/students.csv
+2026-07-07 12:34:30,084 - INFO - Detected File Type : .csv
+2026-07-07 12:34:30,101 - INFO - Dataset loaded successfully.
+2026-07-07 12:34:30,109 - INFO - Rows : 50, Columns : 8
+2026-07-07 12:34:30,110 - INFO - ========== EXTRACT PHASE COMPLETED ==========
+2026-07-07 12:34:30,121 - INFO - Starting data transformation...
+2026-07-07 12:34:30,133 - INFO - 5 duplicate row(s) removed.
+2026-07-07 12:34:30,146 - INFO - Student_ID : 0 missing value(s) handled.
+2026-07-07 12:34:30,150 - INFO - Name : 0 missing value(s) handled.
+2026-07-07 12:34:30,151 - INFO - Age : 0 missing value(s) handled.
+2026-07-07 12:34:30,157 - INFO - Gender : 0 missing value(s) handled.
+2026-07-07 12:34:30,162 - INFO - Department : 0 missing value(s) handled.
+2026-07-07 12:34:30,164 - INFO - Year : 0 missing value(s) handled.
+2026-07-07 12:34:30,167 - INFO - City : 0 missing value(s) handled.
+2026-07-07 12:34:30,170 - INFO - Marks : 0 missing value(s) handled.
+2026-07-07 12:34:30,172 - INFO - Datatype optimization completed.
+2026-07-07 12:34:30,173 - INFO - Transformation completed.
+2026-07-07 12:34:30,179 - INFO - Starting AI Data Validation...
+2026-07-07 12:34:30,202 - INFO - AI Validation Completed Successfully
+2026-07-07 12:34:30,202 - INFO - ========== ANALYSIS PHASE STARTED ==========
+2026-07-07 12:34:30,212 - INFO - Dataset analysis completed.
+2026-07-07 12:34:30,213 - INFO - ========== LOAD PHASE STARTED ==========
+2026-07-07 12:34:30,293 - INFO - Data loaded into SQLite successfully.
+2026-07-07 12:34:30,294 - INFO - ========== LOAD PHASE COMPLETED ==========
+2026-07-07 12:41:05,207 - INFO - ========== EXTRACT PHASE STARTED ==========
+2026-07-07 12:41:05,208 - INFO - Input File : data/raw/students.csv
+2026-07-07 12:41:05,208 - INFO - Detected File Type : .csv
+2026-07-07 12:41:05,266 - INFO - Dataset loaded successfully.
+2026-07-07 12:41:05,281 - INFO - Rows : 50, Columns : 8
+2026-07-07 12:41:05,282 - INFO - ========== EXTRACT PHASE COMPLETED ==========
+2026-07-07 12:41:05,307 - INFO - Starting data transformation...
+2026-07-07 12:41:05,335 - INFO - 5 duplicate row(s) removed.
+2026-07-07 12:41:05,371 - INFO - Student_ID : 0 missing value(s) handled.
+2026-07-07 12:41:05,375 - INFO - Name : 0 missing value(s) handled.
+2026-07-07 12:41:05,377 - INFO - Age : 0 missing value(s) handled.
+2026-07-07 12:41:05,380 - INFO - Gender : 0 missing value(s) handled.
+2026-07-07 12:41:05,384 - INFO - Department : 0 missing value(s) handled.
+2026-07-07 12:41:05,384 - INFO - Year : 0 missing value(s) handled.
+2026-07-07 12:41:05,389 - INFO - City : 0 missing value(s) handled.
+2026-07-07 12:41:05,390 - INFO - Marks : 0 missing value(s) handled.
+2026-07-07 12:41:05,391 - INFO - Datatype optimization completed.
+2026-07-07 12:41:05,392 - INFO - Transformation completed.
+2026-07-07 12:41:05,396 - INFO - Starting AI Data Validation...
+2026-07-07 12:41:05,435 - INFO - AI Validation Completed Successfully
+2026-07-07 12:41:05,436 - INFO - ========== ANALYSIS PHASE STARTED ==========
+2026-07-07 12:41:05,452 - INFO - Dataset analysis completed.
+2026-07-07 12:41:05,453 - INFO - ========== LOAD PHASE STARTED ==========
+2026-07-07 12:41:05,565 - INFO - Data loaded into SQLite successfully.
+2026-07-07 12:41:05,566 - INFO - ========== LOAD PHASE COMPLETED ==========
+2026-07-07 12:42:20,909 - INFO - ========== EXTRACT PHASE STARTED ==========
+2026-07-07 12:42:20,910 - INFO - Input File : data/raw/students.csv
+2026-07-07 12:42:20,910 - INFO - Detected File Type : .csv
+2026-07-07 12:42:20,964 - INFO - Dataset loaded successfully.
+2026-07-07 12:42:20,979 - INFO - Rows : 50, Columns : 8
+2026-07-07 12:42:20,979 - INFO - ========== EXTRACT PHASE COMPLETED ==========
+2026-07-07 12:42:21,007 - INFO - Starting data transformation...
+2026-07-07 12:42:21,025 - INFO - 5 duplicate row(s) removed.
+2026-07-07 12:42:21,071 - INFO - Student_ID : 0 missing value(s) handled.
+2026-07-07 12:42:21,077 - INFO - Name : 0 missing value(s) handled.
+2026-07-07 12:42:21,078 - INFO - Age : 0 missing value(s) handled.
+2026-07-07 12:42:21,084 - INFO - Gender : 0 missing value(s) handled.
+2026-07-07 12:42:21,091 - INFO - Department : 0 missing value(s) handled.
+2026-07-07 12:42:21,093 - INFO - Year : 0 missing value(s) handled.
+2026-07-07 12:42:21,098 - INFO - City : 0 missing value(s) handled.
+2026-07-07 12:42:21,101 - INFO - Marks : 0 missing value(s) handled.
+2026-07-07 12:42:21,104 - INFO - Datatype optimization completed.
+2026-07-07 12:42:21,105 - INFO - Transformation completed.
+2026-07-07 12:42:21,117 - INFO - Starting AI Data Validation...
+2026-07-07 12:42:21,170 - INFO - AI Validation Completed Successfully
+2026-07-07 12:42:21,171 - INFO - ========== ANALYSIS PHASE STARTED ==========
+2026-07-07 12:42:21,192 - INFO - Dataset analysis completed.
+2026-07-07 12:42:21,193 - INFO - ========== LOAD PHASE STARTED ==========
+2026-07-07 12:42:21,307 - INFO - Data loaded into SQLite successfully.
+2026-07-07 12:42:21,308 - INFO - ========== LOAD PHASE COMPLETED ==========

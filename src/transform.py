@@ -4,49 +4,72 @@ import pandas as pd
 
 def transform_data(df):
     """
-    Cleans and transforms employee data.
+    Cleans and transforms any structured dataset.
     """
 
-    # Start Transformation
     logger.info("Starting data transformation...")
-    print("\nStarting data transformation...")
+    print("\n🔄 Starting data transformation...")
 
-    # Count duplicate records
+    # -----------------------------
+    # Remove Duplicate Rows
+    # -----------------------------
     duplicate_count = df.duplicated().sum()
+    df = df.drop_duplicates()
 
-    # Remove duplicate rows
-    # Count duplicates (ignore ID column)
-    duplicate_count = df.duplicated(subset=df.columns.drop("ID")).sum()
+    logger.info(f"{duplicate_count} duplicate row(s) removed.")
 
-    # Remove duplicates (ignore ID column)
-    df = df.drop_duplicates(subset=df.columns.drop("ID"))
-    logger.info(f"{duplicate_count} duplicate record(s) removed.")
+    # -----------------------------
+    # Handle Missing Values
+    # -----------------------------
+    for column in df.columns:
 
-    # Count missing values before filling
-    missing_age = df["Age"].isnull().sum()
-    missing_salary = df["Salary"].isnull().sum()
+        # Numeric Columns
+        if pd.api.types.is_numeric_dtype(df[column]):
 
-    # Fill missing Age with average Age
-    df["Age"] = df["Age"].fillna(df["Age"].mean())
+            missing = df[column].isnull().sum()
 
-    # Fill missing Salary with average Salary
-    df["Salary"] = df["Salary"].fillna(df["Salary"].mean())
+            if missing > 0:
+                df[column] = df[column].fillna(df[column].mean())
 
-    logger.info(
-        f"Missing values handled. "
-        f"Age: {missing_age}, Salary: {missing_salary}"
-    )
+            logger.info(
+                f"{column} : {missing} missing value(s) handled."
+            )
 
-    # Convert Age to Integer
-    df["Age"] = df["Age"].astype(int)
+        # Text Columns
+        else:
 
-    # Convert Salary to Integer
-    df["Salary"] = df["Salary"].astype(int)
+            missing = df[column].isnull().sum()
 
-    logger.info("Age and Salary converted to integer.")
+            df[column] = (
+                df[column]
+                .astype(str)
+                .str.strip()
+                .replace("nan", "Unknown")
+                .replace("", "Unknown")
+            )
 
-    # Finish Transformation
+            df[column] = df[column].fillna("Unknown")
+
+            logger.info(
+                f"{column} : {missing} missing value(s) handled."
+            )
+
+    # -----------------------------
+    # Convert Float to Int
+    # (Only if safe)
+    # -----------------------------
+    for column in df.columns:
+
+        if pd.api.types.is_float_dtype(df[column]):
+
+            if (df[column] % 1 == 0).all():
+
+                df[column] = df[column].astype(int)
+
+    logger.info("Datatype optimization completed.")
+
     print("✅ Data transformed successfully!")
-    logger.info("Data transformation completed successfully.")
+
+    logger.info("Transformation completed.")
 
     return df

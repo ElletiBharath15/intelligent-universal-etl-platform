@@ -1,204 +1,378 @@
 import streamlit as st
 import pandas as pd
-import sqlite3
+import sys
+import os
+import json
 import plotly.express as px
 
-# -----------------------
-# SAFE COLUMN HELPER
-# -----------------------
-def safe_col(df, col):
-    return df[col] if col in df.columns else None
 
-
-# -----------------------
-# DATABASE CONNECTION (SAFE)
-# -----------------------
-try:
-    conn = sqlite3.connect("database/employees.db")
-    df = pd.read_sql("SELECT * FROM employees", conn)
-
-except sqlite3.OperationalError as e:
-    st.error("❌ Database error: Table or file not found")
-    st.text(str(e))
-    st.stop()
-
-except sqlite3.DatabaseError as e:
-    st.error("❌ Database issue")
-    st.text(str(e))
-    st.stop()
-
-except Exception as e:
-    st.error("❌ Unexpected error")
-    st.text(str(e))
-    st.stop()
-
-
-# -----------------------
-# EMPTY DATA CHECK
-# -----------------------
-if df is None or df.empty:
-    st.error("❌ No data found in database")
-    st.stop()
-
-
-# -----------------------
-# TITLE
-# -----------------------
-st.title("📊 Employee ETL Dashboard")
-
-
-# -----------------------
-# SEARCH FILTER
-# -----------------------
-search = st.text_input("🔍 Search Employee Name")
-
-if search:
-    if "Name" in df.columns:
-        df = df[df["Name"].str.contains(search, case=False, na=False)]
-    else:
-        st.warning("Name column not found")
-
-
-# -----------------------
-# CITY FILTER
-# -----------------------
-if "City" in df.columns and not df["City"].dropna().empty:
-    cities = df["City"].dropna().unique()
-    selected_city = st.selectbox("🏙️ Filter by City", ["All"] + list(cities))
-
-    if selected_city != "All":
-        df = df[df["City"] == selected_city]
-
-
-# -----------------------
-# KPI CARDS
-# -----------------------
-st.subheader("📌 Key Metrics")
-
-col1, col2, col3, col4 = st.columns(4)
-
-with col1:
-    st.metric("Total Employees", len(df))
-
-with col2:
-    age = safe_col(df, "Age")
-    st.metric("Average Age", round(age.mean(), 2) if age is not None else "N/A")
-
-with col3:
-    salary = safe_col(df, "Salary")
-    st.metric("Average Salary", round(salary.mean(), 2) if salary is not None else "N/A")
-
-with col4:
-    city = safe_col(df, "City")
-    st.metric("Cities", city.nunique() if city is not None else "N/A")
-
-
-# -----------------------
-# CHART 1: CITY DISTRIBUTION
-# -----------------------
-st.subheader("📊 Employees by City")
-
-try:
-    if "City" in df.columns:
-        city_counts = df["City"].value_counts().reset_index()
-        city_counts.columns = ["City", "Count"]
-
-        fig1 = px.bar(city_counts, x="City", y="Count", title="Employees in Each City")
-        st.plotly_chart(fig1)
-except:
-    st.warning("City chart could not be loaded")
-
-
-# -----------------------
-# CHART 2: SALARY DISTRIBUTION
-# -----------------------
-st.subheader("💰 Salary Distribution")
-
-try:
-    if "Salary" in df.columns:
-        fig2 = px.histogram(df, x="Salary", nbins=10, title="Salary Distribution")
-        st.plotly_chart(fig2)
-except:
-    st.warning("Salary chart could not be loaded")
-
-
-# -----------------------
-# DOWNLOAD CSV
-# -----------------------
-st.subheader("⬇️ Download Data")
-
-csv = df.to_csv(index=False)
-
-st.download_button(
-    label="Download Employee Data as CSV",
-    data=csv,
-    file_name="cleaned_employees.csv",
-    mime="text/csv"
+sys.path.append(
+    os.path.abspath(
+        os.path.join(os.path.dirname(__file__), "..")
+    )
 )
 
 
-# -----------------------
-# DATA VALIDATION REPORT
-# -----------------------
-st.subheader("🧪 Data Validation Report")
-
-issues = []
-
-if df.isnull().sum().sum() > 0:
-    issues.append("⚠️ Missing values found")
-
-if "Salary" in df.columns and (df["Salary"] < 0).any():
-    issues.append("❌ Negative salary values detected")
-
-if "Age" in df.columns:
-    if ((df["Age"] < 18) | (df["Age"] > 60)).any():
-        issues.append("⚠️ Age out of valid range (18–60)")
-
-if df.duplicated().any():
-    issues.append("⚠️ Duplicate records found")
-
-if len(issues) == 0:
-    st.success("✅ No data quality issues found")
-else:
-    for issue in issues:
-        st.warning(issue)
+from src.extract import extract_data
+from src.transform import transform_data
+from src.ai_validator import validate_data
+from src.analyzer import analyze_data
+from src.load import load_data
 
 
-# -----------------------
-# DATA QUALITY SCORE
-# -----------------------
-st.subheader("📊 Data Quality Score")
 
-score = 100
+# -----------------------------
+# Page Configuration
+# -----------------------------
 
-missing = df.isnull().sum().sum()
-score -= missing * 2
-
-duplicates = df.duplicated().sum()
-score -= duplicates * 5
-
-if "Salary" in df.columns:
-    negative_salary = (df["Salary"] < 0).sum()
-    score -= negative_salary * 10
-
-if "Age" in df.columns:
-    invalid_age = ((df["Age"] < 18) | (df["Age"] > 60)).sum()
-    score -= invalid_age * 5
-
-score = max(score, 0)
-
-st.metric("Dataset Health Score", f"{score}/100")
-
-if score >= 80:
-    st.success("🟢 Excellent Data Quality")
-elif score >= 50:
-    st.warning("🟡 Moderate Data Quality")
-else:
-    st.error("🔴 Poor Data Quality")
+st.set_page_config(
+    page_title="Intelligent Universal ETL System",
+    layout="wide"
+)
 
 
-# -----------------------
-# FINAL TABLE
-# -----------------------
-st.subheader("📋 Employee Data")
-st.dataframe(df)
+
+# -----------------------------
+# Title
+# -----------------------------
+
+st.title("🤖 Intelligent Universal ETL System")
+
+st.write(
+    "AI Powered Data Extraction, Cleaning, Validation and Analysis Dashboard"
+)
+
+
+
+# -----------------------------
+# File Upload
+# -----------------------------
+
+uploaded_file = st.file_uploader(
+    "Upload CSV or Excel Dataset",
+    type=["csv", "xlsx"]
+)
+
+
+
+if uploaded_file:
+
+
+    file_path = "data/raw/" + uploaded_file.name
+
+
+    with open(file_path, "wb") as f:
+        f.write(
+            uploaded_file.getbuffer()
+        )
+
+
+    st.success(
+        "File uploaded successfully!"
+    )
+
+
+    # -----------------------------
+    # Extract
+    # -----------------------------
+
+    df = extract_data(
+        file_path
+    )
+
+
+    # -----------------------------
+    # Before Cleaning Metrics
+    # -----------------------------
+
+    raw_records = len(df)
+
+    raw_duplicates = df.duplicated().sum()
+
+    raw_missing = df.isnull().sum().sum()
+
+
+
+    # -----------------------------
+    # Transform
+    # -----------------------------
+
+    cleaned_df = transform_data(
+        df
+    )
+
+
+
+    # -----------------------------
+    # After Cleaning Metrics
+    # -----------------------------
+
+    clean_records = len(cleaned_df)
+
+    clean_duplicates = cleaned_df.duplicated().sum()
+
+    clean_missing = cleaned_df.isnull().sum().sum()
+
+
+
+    # -----------------------------
+    # AI Validation
+    # -----------------------------
+
+    quality_report = validate_data(
+        cleaned_df
+    )
+
+
+
+    # -----------------------------
+    # Analysis
+    # -----------------------------
+
+    analysis = analyze_data(
+        cleaned_df
+    )
+
+
+
+    # -----------------------------
+    # Load Database
+    # -----------------------------
+
+    load_data(
+        cleaned_df)
+    # -----------------------------
+    # Universal Search
+    # -----------------------------
+
+    st.subheader("🔎 Search Dataset")
+
+    search_column = st.selectbox(
+        "Select Column",
+        cleaned_df.columns
+    )
+
+    search_value = st.text_input(
+        "Enter Search Value"
+    )
+
+    if search_value:
+        result = cleaned_df[
+            cleaned_df[search_column]
+            .astype(str)
+            .str.contains(
+                search_value,
+                case=False,
+                na=False
+            )
+        ]
+
+        st.write(f"Records Found: {len(result)}")
+
+        st.dataframe(
+            result,
+            use_container_width=True
+        )
+    # -----------------------------
+    # Before Cleaning
+    # -----------------------------
+
+    st.subheader(
+        "📌 Before Cleaning (Raw Data)"
+    )
+
+
+    c1, c2, c3 = st.columns(3)
+
+
+    c1.metric(
+        "Raw Records",
+        raw_records
+    )
+
+
+    c2.metric(
+        "Raw Duplicates",
+        raw_duplicates
+    )
+
+
+    c3.metric(
+        "Raw Missing Values",
+        raw_missing
+    )
+
+
+
+    # -----------------------------
+    # After Cleaning
+    # -----------------------------
+
+    st.subheader(
+        "🧹 After Cleaning (Transformed Data)"
+    )
+
+
+    c1, c2, c3 = st.columns(3)
+
+
+    c1.metric(
+        "Clean Records",
+        clean_records
+    )
+
+
+    c2.metric(
+        "Clean Duplicates",
+        clean_duplicates
+    )
+
+
+    c3.metric(
+        "Clean Missing Values",
+        clean_missing
+    )
+
+
+
+    # -----------------------------
+    # Data Quality Score
+    # -----------------------------
+
+    st.subheader(
+        "📊 Data Quality Score"
+    )
+
+
+    st.metric(
+        "Quality Score",
+        f'{quality_report["Data Quality Score"]}%'
+    )
+
+
+
+    # -----------------------------
+    # AI Validation Details
+    # -----------------------------
+
+    st.subheader(
+        "🤖 AI Validation Report"
+    )
+
+
+    c1, c2, c3, c4 = st.columns(4)
+
+
+    c1.metric(
+        "Missing Values",
+        quality_report["Missing Values"]
+    )
+
+
+    c2.metric(
+        "Duplicates",
+        quality_report["Duplicate Records"]
+    )
+
+
+    c3.metric(
+        "Outliers",
+        quality_report["Outliers Detected"]
+    )
+
+
+    c4.metric(
+        "Invalid Patterns",
+        quality_report["Invalid Patterns"]
+    )
+
+
+
+    # -----------------------------
+    # Basic Graph
+    # -----------------------------
+
+    st.subheader(
+        "📈 Basic Data Analysis"
+    )
+
+
+    numeric_columns = cleaned_df.select_dtypes(
+        include="number"
+    ).columns
+
+
+    if len(numeric_columns) > 0:
+
+
+        selected = st.selectbox(
+            "Select Numeric Column",
+            numeric_columns
+        )
+
+
+        fig = px.histogram(
+            cleaned_df,
+            x=selected,
+            title=f"{selected} Distribution"
+        )
+
+
+        st.plotly_chart(
+            fig,
+            use_container_width=True
+        )
+
+
+
+    # -----------------------------
+    # Cleaned Dataset
+    # -----------------------------
+
+    st.subheader(
+        "📄 Cleaned Dataset"
+    )
+
+
+    st.dataframe(
+        cleaned_df,
+        use_container_width=True
+    )
+
+
+
+    # -----------------------------
+    # Download Options
+    # -----------------------------
+
+    st.subheader(
+        "📥 Download"
+    )
+
+
+    csv = cleaned_df.to_csv(
+        index=False
+    )
+
+
+    st.download_button(
+        "Download Cleaned Dataset",
+        csv,
+        "cleaned_dataset.csv",
+        "text/csv"
+    )
+
+
+
+    report_json = json.dumps(
+        quality_report,
+        indent=4
+    )
+
+
+    st.download_button(
+        "Download AI Quality Report",
+        report_json,
+        "AI_quality_report.json",
+        "application/json"
+    )
